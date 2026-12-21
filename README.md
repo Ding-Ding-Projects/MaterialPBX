@@ -105,3 +105,9 @@ The upgraded verification pass includes 62-row public-site checks with 62 delibe
 The release workflow now runs the committed line counter against the exact release target; publishes source, tests and verification, styles and markup, documentation, configuration and data, generated, excluded, grand, nonblank, and surviving-line attribution totals; links digest-verified public dim-sum provenance without copying the photograph; builds through the supported installer verifier; and attaches a self-contained native-host deployment archive. It rejects reused tag refs, equal installed versions, mismatched exact-commit installer icons, incomplete native payloads, and published assets whose downloaded bytes differ from staging. The workflow still performs build, packaging, evidence, and publication only; local checks and runtime evidence remain separate.
 
 </details>
+
+## Dim Sum condition
+
+The dim sum code (the dim sum surprise, its switch and the dim sum release code
+names) can never be turned off and may not be modified, removed or bypassed
+without written permission. See `ADDITIONAL-TERMS.md`.
